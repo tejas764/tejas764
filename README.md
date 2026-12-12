@@ -10,16 +10,13 @@
 
 ## 🚀 01 / Featured Builds
 
-A collection of projects focused on **AI, full-stack engineering, cybersecurity, and societal impact.**
-
-| Project | Description | Tech Stack |
-|---|---|---|
-| **[ProctorAI](https://github.com/tejas764/ProctorAI_1)** | AI-powered exam monitoring integrating gaze analysis, voice verification, lip-sync analysis, and risk detection. | Python, Flask, OpenCV, OpenVINO |
-| **[ResQNet](https://github.com/tejas764/FSD_LAbs)** | Offline-first disaster management platform supporting emergency reports, rescue coordination, resource tracking, and offline data storage. | JavaScript, IndexedDB, Leaflet, PWA |
-| **[NetGuard](https://github.com/tejas764/ML_project)** | Machine-learning network intrusion detection prototype with traffic classification and an interactive analytics dashboard. | Python, Scikit-learn, Streamlit |
-| **[Tunneling Insights](https://github.com/tejas764/Tunneling-Insights)** | Cybersecurity research project focused on explainable DNS tunneling detection in controlled environments. | Python, Scapy, Streamlit |
-| **[WanderLust](https://github.com/tejas764/Hotel_Booking_Project)** | Full-stack accommodation listings and reviews with authentication and database integration. | Node.js, Express, MongoDB, EJS |
-| **[SOS App](https://github.com/tejas764/Sos-app)** | Android emergency-assistance prototype exploring SOS alerts and location-aware workflows. | Kotlin, Google Maps, Android |
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **[AgriVista](https://github.com/tejas764/agrista-development)** | Helps farmers compare mandi prices and estimate what a crop sale will yield after transport and commission. | React, TypeScript, TanStack Start |
+| **[WorkHub AI](https://github.com/tejas764/workhub)** | Gives faculty and coordinators a shared workspace for meetings, tasks, and questions answered from department documents. | Next.js, Supabase, PostgreSQL |
+| **[ProctorAI](https://github.com/tejas764/ProctorAI_1)** | Combines speaker verification, lip-sync analysis, and calibrated gaze tracking in an exam-monitoring research prototype. | Python, Flask, OpenCV, OpenVINO |
+| **[ResQNet](https://github.com/tejas764/FSD_LAbs)** | Lets relief teams record incidents and track resources offline in the browser. The prototype simulates synchronization when connectivity returns. | JavaScript, IndexedDB, Leaflet |
+| **[WanderLust](https://github.com/tejas764/Hotel_Booking_Project)** | Lets travelers browse accommodation listings and share reviews. | Node.js, Express, MongoDB, EJS |
 
 ---
 
@@ -38,6 +35,7 @@ A collection of projects focused on **AI, full-stack engineering, cybersecurity,
 
 | Repository | Focus |
 | --- | --- |
+| [AgriVista](https://github.com/tejas764/agrista-development) | Mandi comparisons, farm weather, and government schemes |
 | [WorkHub AI](https://github.com/tejas764/workhub) | Department workspace and document-grounded AI |
 | [WanderLust](https://github.com/tejas764/Hotel_Booking_Project) | Accommodation listings, accounts, and reviews |
 | [Interface registration](https://github.com/tejas764/interface-3) | Event registration, receipts, and email workflows |
